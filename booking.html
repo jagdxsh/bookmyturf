@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Book Turf</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="navbar">
+    <h2>BookMyTurf</h2>
+  </div>
+
+  <div class="main">
+
+  <h2 id="turfName"></h2>
+
+<p>Your Name</p>
+<input type="text" id="username" placeholder="Enter your name">
+
+    <h1>Book Turf</h1>
+    <p>Select date and time</p>
+    <input type="date">
+    <input type="time">
+    <br><br>
+
+<label>Select Time Slot</label><br>
+<select>
+  <option>6 AM - 7 AM</option>
+  <option>7 AM - 8 AM</option>
+  <option>8 AM - 9 AM</option>
+  <option>6 PM - 7 PM</option>
+  <option>7 PM - 8 PM</option>
+</select>
+
+<br><br>
+<button id="confirmBtn">Confirm Booking</button>
+<p id="message" style="margin-top: 15px; font-weight: bold;"></p>
+
+
+  </div>
+
+  <script>
+  document.getElementById("confirmBtn").addEventListener("click", function () {
+    document.getElementById("message").innerText =
+      "Booking Successful 🎉";
+  });
+</script>
+
+<script  src="booking.js"> </script>
+</body>
+</html>

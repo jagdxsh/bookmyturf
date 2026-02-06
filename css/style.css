@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+.navbar {
+  background-color: #0f5132;
+  color: white;
+  padding: 15px;
+}
+body {
+  margin: 0;
+}
+.main {
+  margin-top: 40px;
+}
+.turf-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin: 20px auto;
+  width: 300px;
+  border-radius: 8px;
+}
+.turf-card button {
+  background-color: #198754;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.main h2 {
+  text-align: center;
+}
